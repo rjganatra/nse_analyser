@@ -3,9 +3,9 @@
   "name": "Siemens Energy India Ltd",
   "sector": "Capital Goods",
   "screener_url": "https://www.screener.in/company/ENRIN/consolidated/",
-  "score_pct": 69.0,
-  "passes": 6,
-  "fails": 1,
+  "score_pct": 75.5,
+  "passes": 7,
+  "fails": 0,
   "neutrals": 6,
   "verdict": "Moderate -- dig deeper",
   "verdict_color": "amber",
@@ -15,15 +15,15 @@
       "label": "Sales growth >= industry",
       "result": "pass",
       "score": 1.0,
-      "detail": "Avg growth 195.0% vs benchmark 12.0%",
+      "detail": "Avg growth 113.0% vs benchmark 12.0%",
       "weight": 1.0
     },
     {
       "id": "c2",
       "label": "OPM > industry",
-      "result": "fail",
-      "score": 0.0,
-      "detail": "OPM 20.0% below benchmark 22.0%",
+      "result": "pass",
+      "score": 1.0,
+      "detail": "OPM 23.0% vs benchmark 22.0%",
       "weight": 1.0
     },
     {
@@ -31,7 +31,7 @@
       "label": "EPS consistently increasing",
       "result": "neutral",
       "score": 0.5,
-      "detail": "Trend: 30.9 (last 1Y)",
+      "detail": "Trend: 30.9 -> 50.0 (last 2Y)",
       "weight": 1.5
     },
     {
@@ -47,7 +47,7 @@
       "label": "Reserves increasing",
       "result": "pass",
       "score": 1.0,
-      "detail": "Reserves: 3782.0 -> 4310.0 -> 4741.0 (last 3Y) Cr",
+      "detail": "Reserves: 3782.0 -> 4310.0 -> 5902.0 (last 3Y) Cr",
       "weight": 1.0
     },
     {
@@ -71,7 +71,7 @@
       "label": "Fixed assets increasing",
       "result": "pass",
       "score": 1.0,
-      "detail": "Fixed assets: 435.0 -> 536.0 -> 610.0 (last 3Y) Cr",
+      "detail": "Fixed assets: 435.0 -> 536.0 -> 714.0 (last 3Y) Cr",
       "weight": 0.8
     },
     {
@@ -87,7 +87,7 @@
       "label": "CFO positive & increasing",
       "result": "pass",
       "score": 1.0,
-      "detail": "CFO 3670.0 Cr: 0.0 -> 103.0 -> 3670.0 (last 3Y) Cr",
+      "detail": "CFO 1420.0 Cr: 103.0 -> 3670.0 -> 1420.0 (last 3Y) Cr",
       "weight": 2.0
     },
     {
@@ -95,7 +95,7 @@
       "label": "CFI negative (investing in growth)",
       "result": "pass",
       "score": 1.0,
-      "detail": "CFI = -3483.0 Cr -- investing actively",
+      "detail": "CFI = -1258.0 Cr -- investing actively",
       "weight": 1.0
     },
     {
@@ -103,7 +103,7 @@
       "label": "CFF: debt repayment or growth",
       "result": "pass",
       "score": 1.0,
-      "detail": "CFF = -55.0 Cr -- net debt repayment",
+      "detail": "CFF = -239.0 Cr -- net debt repayment",
       "weight": 1.0
     },
     {
@@ -111,7 +111,7 @@
       "label": "ROE > ROCE",
       "result": "neutral",
       "score": 0.5,
-      "detail": "ROE=N/A ROCE=68.0%",
+      "detail": "ROE=N/A ROCE=46.0%",
       "weight": 1.5
     }
   ],
@@ -133,5 +133,5 @@
     "npm": 18.0,
     "sg": 12.0
   },
-  "scanned_at": "2026-11-22T09:39:30.152233+00:00"
+  "scanned_at": "2026-11-29T10:12:26.262926+00:00"
 }

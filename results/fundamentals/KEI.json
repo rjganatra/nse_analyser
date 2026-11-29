@@ -116,9 +116,9 @@
     }
   ],
   "top_ratios": {
-    "Current Price": 3828.0,
-    "Market Cap": 36614.0,
-    "P/E": 34.7,
+    "Current Price": 3754.0,
+    "Market Cap": 35904.0,
+    "P/E": 34.0,
     "Industry P/E": null,
     "P/B": null,
     "ROE %": 14.7,
@@ -126,12 +126,12 @@
     "Debt / Equity": null,
     "Div. Yield %": 0.12,
     "52W High": 5931.0,
-    "52W Low": 3652.0
+    "52W Low": 3634.0
   },
   "benchmark": {
     "opm": 22.0,
     "npm": 18.0,
     "sg": 12.0
   },
-  "scanned_at": "2026-11-22T09:30:28.055617+00:00"
+  "scanned_at": "2026-11-29T10:03:09.442233+00:00"
 }
