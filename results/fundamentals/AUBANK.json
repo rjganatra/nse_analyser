@@ -116,9 +116,9 @@
     }
   ],
   "top_ratios": {
-    "Current Price": 985.0,
-    "Market Cap": 74057.0,
-    "P/E": 217.0,
+    "Current Price": 963.0,
+    "Market Cap": 72414.0,
+    "P/E": 213.0,
     "Industry P/E": null,
     "P/B": null,
     "ROE %": 22.3,
@@ -133,5 +133,5 @@
     "npm": 8.0,
     "sg": 10.0
   },
-  "scanned_at": "2026-11-29T09:44:51.534231+00:00"
+  "scanned_at": "2026-12-06T09:45:43.922568+00:00"
 }
