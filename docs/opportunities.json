@@ -1,7 +1,7 @@
 {
   "meta": {
     "strategy": "opportunities",
-    "scanned_at": "2026-12-24T18:17:05.786235+00:00",
+    "scanned_at": "2026-12-25T14:33:25.711304+00:00",
     "total": 500,
     "success": 468,
     "opportunities": 343,
@@ -3101,7 +3101,7 @@
         "roce": 10.7,
         "de": null,
         "div_yield": 0.82,
-        "market_cap": 32249.0
+        "market_cap": 32250.0
       }
     },
     {
@@ -3413,7 +3413,7 @@
         "roce": 12.4,
         "de": null,
         "div_yield": 0.11,
-        "market_cap": 77537.0
+        "market_cap": 77566.0
       }
     },
     {
@@ -4244,7 +4244,7 @@
         "roe": 8.64,
         "roce": 9.27,
         "de": null,
-        "div_yield": 1.79,
+        "div_yield": 1.88,
         "market_cap": 9985.0
       }
     },
@@ -5753,7 +5753,7 @@
         "roce": 16.8,
         "de": null,
         "div_yield": 0.0,
-        "market_cap": 21862.0
+        "market_cap": 21869.0
       }
     },
     {
@@ -8616,7 +8616,7 @@
         "roce": 2.52,
         "de": null,
         "div_yield": 0.0,
-        "market_cap": 36108.0
+        "market_cap": 36107.0
       }
     },
     {
@@ -11817,7 +11817,7 @@
         "roce": 10.7,
         "de": null,
         "div_yield": 0.82,
-        "market_cap": 32249.0
+        "market_cap": 32250.0
       }
     },
     {
@@ -12492,7 +12492,7 @@
         "roe": 8.64,
         "roce": 9.27,
         "de": null,
-        "div_yield": 1.79,
+        "div_yield": 1.88,
         "market_cap": 9985.0
       }
     },
@@ -13559,7 +13559,7 @@
         "roce": 12.4,
         "de": null,
         "div_yield": 0.11,
-        "market_cap": 77537.0
+        "market_cap": 77566.0
       }
     },
     {
@@ -15016,7 +15016,7 @@
         "roce": 16.8,
         "de": null,
         "div_yield": 0.0,
-        "market_cap": 21862.0
+        "market_cap": 21869.0
       }
     },
     {
@@ -16820,7 +16820,7 @@
         "roce": -14.6,
         "de": null,
         "div_yield": 0.0,
-        "market_cap": 6978.0
+        "market_cap": 6980.0
       }
     },
     {
@@ -18598,7 +18598,7 @@
         "roce": 17.5,
         "de": null,
         "div_yield": 1.59,
-        "market_cap": 32273.0
+        "market_cap": 32275.0
       }
     },
     {
@@ -19416,7 +19416,7 @@
         "roce": 16.4,
         "de": null,
         "div_yield": 0.36,
-        "market_cap": 118649.0
+        "market_cap": 118654.0
       }
     },
     {
@@ -19872,7 +19872,7 @@
         "roce": 2.52,
         "de": null,
         "div_yield": 0.0,
-        "market_cap": 36108.0
+        "market_cap": 36107.0
       }
     },
     {
