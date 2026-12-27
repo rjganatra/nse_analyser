@@ -47,7 +47,7 @@
       "label": "Reserves increasing",
       "result": "pass",
       "score": 1.0,
-      "detail": "Reserves: 6287.0 -> 15934.0 -> 18902.0 (last 3Y) Cr",
+      "detail": "Reserves: 15934.0 -> 18902.0 -> 21094.0 (last 3Y) Cr",
       "weight": 1.0
     },
     {
@@ -71,7 +71,7 @@
       "label": "Fixed assets increasing",
       "result": "pass",
       "score": 1.0,
-      "detail": "Fixed assets: 8409.0 -> 13402.0 -> 16759.0 (last 3Y) Cr",
+      "detail": "Fixed assets: 13402.0 -> 16759.0 -> 18397.0 (last 3Y) Cr",
       "weight": 0.8
     },
     {
@@ -116,15 +116,15 @@
     }
   ],
   "top_ratios": {
-    "Current Price": 436.0,
-    "Market Cap": 147479.0,
-    "P/E": 42.7,
+    "Current Price": 418.0,
+    "Market Cap": 141458.0,
+    "P/E": 40.9,
     "Industry P/E": null,
     "P/B": null,
     "ROE %": 16.4,
     "ROCE %": 19.7,
     "Debt / Equity": null,
-    "Div. Yield %": 0.34,
+    "Div. Yield %": 0.36,
     "52W High": 556.0,
     "52W Low": 381.0
   },
@@ -133,5 +133,5 @@
     "npm": 10.0,
     "sg": 10.0
   },
-  "scanned_at": "2026-12-20T08:00:49.268651+00:00"
+  "scanned_at": "2026-12-27T08:34:57.573546+00:00"
 }

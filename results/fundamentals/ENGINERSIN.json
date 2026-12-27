@@ -111,21 +111,21 @@
       "label": "ROE > ROCE",
       "result": "fail",
       "score": 0.0,
-      "detail": "ROE 23.4% <= ROCE 30.0% -- leverage not adding value",
+      "detail": "ROE 23.5% <= ROCE 30.0% -- leverage not adding value",
       "weight": 1.5
     }
   ],
   "top_ratios": {
-    "Current Price": 303.0,
-    "Market Cap": 17052.0,
-    "P/E": 19.0,
+    "Current Price": 334.0,
+    "Market Cap": 18753.0,
+    "P/E": 20.9,
     "Industry P/E": null,
     "P/B": null,
-    "ROE %": 23.4,
+    "ROE %": 23.5,
     "ROCE %": 30.4,
     "Debt / Equity": null,
-    "Div. Yield %": 1.65,
-    "52W High": 324.0,
+    "Div. Yield %": 1.5,
+    "52W High": 343.0,
     "52W Low": 164.0
   },
   "benchmark": {
@@ -133,5 +133,5 @@
     "npm": 8.0,
     "sg": 10.0
   },
-  "scanned_at": "2026-12-20T07:39:39.662871+00:00"
+  "scanned_at": "2026-12-27T08:13:35.699205+00:00"
 }
