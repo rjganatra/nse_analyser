@@ -1,7 +1,7 @@
 {
   "meta": {
     "strategy": "opportunities",
-    "scanned_at": "2026-12-28T17:28:41.367121+00:00",
+    "scanned_at": "2026-12-28T22:02:41.966507+00:00",
     "total": 500,
     "success": 468,
     "opportunities": 347,
@@ -449,7 +449,7 @@
         "roce": 21.6,
         "de": null,
         "div_yield": 0.94,
-        "market_cap": 49485.0
+        "market_cap": 49487.0
       }
     },
     {
@@ -743,10 +743,10 @@
       "name": "Clean Science & Technology Ltd",
       "sector": "Chemicals",
       "current_price": 617.0,
-      "week52_high": 905.0,
+      "week52_high": 900.0,
       "week52_low": 604.0,
       "pct_above_52w_low": 2.2,
-      "pct_below_52w_high": 31.8,
+      "pct_below_52w_high": 31.4,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -951,10 +951,10 @@
       "name": "EID Parry (India) Ltd",
       "sector": "Fast Moving Consumer Goods",
       "current_price": 616.0,
-      "week52_high": 1078.0,
+      "week52_high": 1058.0,
       "week52_low": 594.0,
       "pct_above_52w_low": 3.7,
-      "pct_below_52w_high": 42.9,
+      "pct_below_52w_high": 41.8,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -1133,10 +1133,10 @@
       "name": "Godfrey Phillips India Ltd",
       "sector": "Fast Moving Consumer Goods",
       "current_price": 1614.0,
-      "week52_high": 2845.0,
+      "week52_high": 2837.0,
       "week52_low": 1595.0,
       "pct_above_52w_low": 1.2,
-      "pct_below_52w_high": 43.3,
+      "pct_below_52w_high": 43.1,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -1185,10 +1185,10 @@
       "name": "Gravita India Ltd",
       "sector": "Metals & Mining",
       "current_price": 1344.0,
-      "week52_high": 1914.0,
+      "week52_high": 1885.0,
       "week52_low": 1267.0,
       "pct_above_52w_low": 6.1,
-      "pct_below_52w_high": 29.8,
+      "pct_below_52w_high": 28.7,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -1575,10 +1575,10 @@
       "name": "Indian Railway Catering & Tourism Corporation Ltd",
       "sector": "Consumer Services",
       "current_price": 424.0,
-      "week52_high": 711.0,
+      "week52_high": 702.0,
       "week52_low": 420.0,
       "pct_above_52w_low": 1.0,
-      "pct_below_52w_high": 40.4,
+      "pct_below_52w_high": 39.6,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -1627,10 +1627,10 @@
       "name": "Intellect Design Arena Ltd",
       "sector": "Information Technology",
       "current_price": 470.0,
-      "week52_high": 1012.0,
+      "week52_high": 1005.0,
       "week52_low": 462.0,
       "pct_above_52w_low": 1.7,
-      "pct_below_52w_high": 53.6,
+      "pct_below_52w_high": 53.2,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -1991,10 +1991,10 @@
       "name": "NBCC (India) Ltd",
       "sector": "Construction",
       "current_price": 71.0,
-      "week52_high": 126.0,
+      "week52_high": 124.0,
       "week52_low": 67.0,
       "pct_above_52w_low": 6.0,
-      "pct_below_52w_high": 43.7,
+      "pct_below_52w_high": 42.7,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -2200,8 +2200,8 @@
       "sector": "Oil & Gas",
       "current_price": 420.0,
       "week52_high": 531.0,
-      "week52_low": 401.0,
-      "pct_above_52w_low": 4.7,
+      "week52_low": 404.0,
+      "pct_above_52w_low": 4.0,
       "pct_below_52w_high": 20.9,
       "near_52w_low": true,
       "tags": [
@@ -2425,7 +2425,7 @@
         "roce": 6.46,
         "de": null,
         "div_yield": 0.74,
-        "market_cap": 7003.0
+        "market_cap": 7004.0
       }
     },
     {
@@ -2459,10 +2459,10 @@
       "name": "Rail Vikas Nigam Ltd",
       "sector": "Construction",
       "current_price": 183.0,
-      "week52_high": 401.0,
+      "week52_high": 373.0,
       "week52_low": 177.0,
       "pct_above_52w_low": 3.4,
-      "pct_below_52w_high": 54.4,
+      "pct_below_52w_high": 50.9,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -2485,10 +2485,10 @@
       "name": "Railtel Corporation of India Ltd",
       "sector": "Telecommunication",
       "current_price": 233.0,
-      "week52_high": 388.0,
+      "week52_high": 381.0,
       "week52_low": 220.0,
       "pct_above_52w_low": 5.9,
-      "pct_below_52w_high": 39.9,
+      "pct_below_52w_high": 38.8,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -2537,10 +2537,10 @@
       "name": "Reliance Power Ltd",
       "sector": "Power",
       "current_price": 15.1,
-      "week52_high": 37.0,
+      "week52_high": 36.4,
       "week52_low": 15.0,
       "pct_above_52w_low": 0.7,
-      "pct_below_52w_high": 59.2,
+      "pct_below_52w_high": 58.5,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -4383,10 +4383,10 @@
       "name": "ITC Ltd",
       "sector": "Fast Moving Consumer Goods",
       "current_price": 297.0,
-      "week52_high": 405.0,
+      "week52_high": 404.0,
       "week52_low": 253.0,
       "pct_above_52w_low": 17.4,
-      "pct_below_52w_high": 26.7,
+      "pct_below_52w_high": 26.5,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -5449,10 +5449,10 @@
       "name": "SignatureGlobal India Ltd",
       "sector": "Realty",
       "current_price": 803.0,
-      "week52_high": 1140.0,
+      "week52_high": 1138.0,
       "week52_low": 695.0,
       "pct_above_52w_low": 15.5,
-      "pct_below_52w_high": 29.6,
+      "pct_below_52w_high": 29.4,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -5502,8 +5502,8 @@
       "sector": "Metals & Mining",
       "current_price": 150.0,
       "week52_high": 210.0,
-      "week52_low": 133.0,
-      "pct_above_52w_low": 12.8,
+      "week52_low": 134.0,
+      "pct_above_52w_low": 11.9,
       "pct_below_52w_high": 28.6,
       "near_52w_low": true,
       "tags": [
@@ -5527,10 +5527,10 @@
       "name": "Swan Corp Ltd",
       "sector": "Chemicals",
       "current_price": 261.0,
-      "week52_high": 494.0,
+      "week52_high": 479.0,
       "week52_low": 222.0,
       "pct_above_52w_low": 17.6,
-      "pct_below_52w_high": 47.2,
+      "pct_below_52w_high": 45.5,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -5865,10 +5865,10 @@
       "name": "Vishal Mega Mart Ltd",
       "sector": "Consumer Services",
       "current_price": 85.6,
-      "week52_high": 138.0,
+      "week52_high": 137.0,
       "week52_low": 76.1,
       "pct_above_52w_low": 12.5,
-      "pct_below_52w_high": 38.0,
+      "pct_below_52w_high": 37.5,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -6151,10 +6151,10 @@
       "name": "Coromandel International Ltd",
       "sector": "Chemicals",
       "current_price": 2080.0,
-      "week52_high": 2409.0,
+      "week52_high": 2399.0,
       "week52_low": 1651.0,
       "pct_above_52w_low": 26.0,
-      "pct_below_52w_high": 13.7,
+      "pct_below_52w_high": 13.3,
       "near_52w_low": true,
       "tags": [
         "DISCOUNTED_ZONE"
@@ -6481,7 +6481,7 @@
         "roce": 7.02,
         "de": null,
         "div_yield": 1.52,
-        "market_cap": 1323741.0
+        "market_cap": 1323762.0
       }
     },
     {
@@ -6646,10 +6646,10 @@
       "name": "KFin Technologies Ltd",
       "sector": "Financial Services",
       "current_price": 974.0,
-      "week52_high": 1109.0,
+      "week52_high": 1103.0,
       "week52_low": 784.0,
       "pct_above_52w_low": 24.2,
-      "pct_below_52w_high": 12.2,
+      "pct_below_52w_high": 11.7,
       "near_52w_low": true,
       "tags": [
         "DISCOUNTED_ZONE"
@@ -6664,7 +6664,7 @@
         "roce": 29.2,
         "de": null,
         "div_yield": 1.23,
-        "market_cap": 16841.0
+        "market_cap": 16843.0
       }
     },
     {
@@ -7063,10 +7063,10 @@
       "name": "Swiggy Ltd",
       "sector": "Consumer Services",
       "current_price": 211.0,
-      "week52_high": 407.0,
+      "week52_high": 400.0,
       "week52_low": 169.0,
       "pct_above_52w_low": 24.9,
-      "pct_below_52w_high": 48.2,
+      "pct_below_52w_high": 47.2,
       "near_52w_low": true,
       "tags": [
         "DISCOUNTED_ZONE"
@@ -7584,8 +7584,8 @@
       "sector": "Chemicals",
       "current_price": 2040.0,
       "week52_high": 2112.0,
-      "week52_low": 829.0,
-      "pct_above_52w_low": 146.1,
+      "week52_low": 830.0,
+      "pct_above_52w_low": 145.8,
       "pct_below_52w_high": 3.4,
       "near_52w_low": false,
       "tags": [
@@ -8277,7 +8277,7 @@
         "roce": 7.18,
         "de": null,
         "div_yield": 0.73,
-        "market_cap": 1183170.0
+        "market_cap": 1183202.0
       }
     },
     {
@@ -9353,10 +9353,10 @@
       "name": "Reliance Power Ltd",
       "sector": "Power",
       "current_price": 15.1,
-      "week52_high": 37.0,
+      "week52_high": 36.4,
       "week52_low": 15.0,
       "pct_above_52w_low": 0.7,
-      "pct_below_52w_high": 59.2,
+      "pct_below_52w_high": 58.5,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -9483,10 +9483,10 @@
       "name": "Indian Railway Catering & Tourism Corporation Ltd",
       "sector": "Consumer Services",
       "current_price": 424.0,
-      "week52_high": 711.0,
+      "week52_high": 702.0,
       "week52_low": 420.0,
       "pct_above_52w_low": 1.0,
-      "pct_below_52w_high": 40.4,
+      "pct_below_52w_high": 39.6,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -9717,10 +9717,10 @@
       "name": "Godfrey Phillips India Ltd",
       "sector": "Fast Moving Consumer Goods",
       "current_price": 1614.0,
-      "week52_high": 2845.0,
+      "week52_high": 2837.0,
       "week52_low": 1595.0,
       "pct_above_52w_low": 1.2,
-      "pct_below_52w_high": 43.3,
+      "pct_below_52w_high": 43.1,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -9951,10 +9951,10 @@
       "name": "Intellect Design Arena Ltd",
       "sector": "Information Technology",
       "current_price": 470.0,
-      "week52_high": 1012.0,
+      "week52_high": 1005.0,
       "week52_low": 462.0,
       "pct_above_52w_low": 1.7,
-      "pct_below_52w_high": 53.6,
+      "pct_below_52w_high": 53.2,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -10081,10 +10081,10 @@
       "name": "Clean Science & Technology Ltd",
       "sector": "Chemicals",
       "current_price": 617.0,
-      "week52_high": 905.0,
+      "week52_high": 900.0,
       "week52_low": 604.0,
       "pct_above_52w_low": 2.2,
-      "pct_below_52w_high": 31.8,
+      "pct_below_52w_high": 31.4,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -10601,10 +10601,10 @@
       "name": "Rail Vikas Nigam Ltd",
       "sector": "Construction",
       "current_price": 183.0,
-      "week52_high": 401.0,
+      "week52_high": 373.0,
       "week52_low": 177.0,
       "pct_above_52w_low": 3.4,
-      "pct_below_52w_high": 54.4,
+      "pct_below_52w_high": 50.9,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -10757,10 +10757,10 @@
       "name": "EID Parry (India) Ltd",
       "sector": "Fast Moving Consumer Goods",
       "current_price": 616.0,
-      "week52_high": 1078.0,
+      "week52_high": 1058.0,
       "week52_low": 594.0,
       "pct_above_52w_low": 3.7,
-      "pct_below_52w_high": 42.9,
+      "pct_below_52w_high": 41.8,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -10828,6 +10828,32 @@
         "de": null,
         "div_yield": 3.03,
         "market_cap": 10268.0
+      }
+    },
+    {
+      "symbol": "OIL",
+      "name": "Oil India Ltd",
+      "sector": "Oil & Gas",
+      "current_price": 420.0,
+      "week52_high": 531.0,
+      "week52_low": 404.0,
+      "pct_above_52w_low": 4.0,
+      "pct_below_52w_high": 20.9,
+      "near_52w_low": true,
+      "tags": [
+        "AT_52W_LOW"
+      ],
+      "is_opportunity": true,
+      "screener_url": "https://www.screener.in/company/OIL/consolidated/",
+      "ratios": {
+        "pe": 7.4,
+        "industry_pe": null,
+        "pb": null,
+        "roe": 12.2,
+        "roce": 11.5,
+        "de": null,
+        "div_yield": 2.74,
+        "market_cap": 68366.0
       }
     },
     {
@@ -10987,32 +11013,6 @@
       }
     },
     {
-      "symbol": "OIL",
-      "name": "Oil India Ltd",
-      "sector": "Oil & Gas",
-      "current_price": 420.0,
-      "week52_high": 531.0,
-      "week52_low": 401.0,
-      "pct_above_52w_low": 4.7,
-      "pct_below_52w_high": 20.9,
-      "near_52w_low": true,
-      "tags": [
-        "AT_52W_LOW"
-      ],
-      "is_opportunity": true,
-      "screener_url": "https://www.screener.in/company/OIL/consolidated/",
-      "ratios": {
-        "pe": 7.4,
-        "industry_pe": null,
-        "pb": null,
-        "roe": 12.2,
-        "roce": 11.5,
-        "de": null,
-        "div_yield": 2.74,
-        "market_cap": 68366.0
-      }
-    },
-    {
       "symbol": "RHIM",
       "name": "RHI Magnesita India Ltd",
       "sector": "Capital Goods",
@@ -11035,7 +11035,7 @@
         "roce": 6.46,
         "de": null,
         "div_yield": 0.74,
-        "market_cap": 7003.0
+        "market_cap": 7004.0
       }
     },
     {
@@ -11304,10 +11304,10 @@
       "name": "Railtel Corporation of India Ltd",
       "sector": "Telecommunication",
       "current_price": 233.0,
-      "week52_high": 388.0,
+      "week52_high": 381.0,
       "week52_low": 220.0,
       "pct_above_52w_low": 5.9,
-      "pct_below_52w_high": 39.9,
+      "pct_below_52w_high": 38.8,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -11330,10 +11330,10 @@
       "name": "NBCC (India) Ltd",
       "sector": "Construction",
       "current_price": 71.0,
-      "week52_high": 126.0,
+      "week52_high": 124.0,
       "week52_low": 67.0,
       "pct_above_52w_low": 6.0,
-      "pct_below_52w_high": 43.7,
+      "pct_below_52w_high": 42.7,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -11356,10 +11356,10 @@
       "name": "Gravita India Ltd",
       "sector": "Metals & Mining",
       "current_price": 1344.0,
-      "week52_high": 1914.0,
+      "week52_high": 1885.0,
       "week52_low": 1267.0,
       "pct_above_52w_low": 6.1,
-      "pct_below_52w_high": 29.8,
+      "pct_below_52w_high": 28.7,
       "near_52w_low": true,
       "tags": [
         "AT_52W_LOW"
@@ -11972,7 +11972,7 @@
         "roce": 21.6,
         "de": null,
         "div_yield": 0.94,
-        "market_cap": 49485.0
+        "market_cap": 49487.0
       }
     },
     {
@@ -12964,6 +12964,32 @@
       }
     },
     {
+      "symbol": "SAIL",
+      "name": "Steel Authority of India Ltd",
+      "sector": "Metals & Mining",
+      "current_price": 150.0,
+      "week52_high": 210.0,
+      "week52_low": 134.0,
+      "pct_above_52w_low": 11.9,
+      "pct_below_52w_high": 28.6,
+      "near_52w_low": true,
+      "tags": [
+        "NEAR_52W_LOW"
+      ],
+      "is_opportunity": true,
+      "screener_url": "https://www.screener.in/company/SAIL/consolidated/",
+      "ratios": {
+        "pe": 10.3,
+        "industry_pe": null,
+        "pb": null,
+        "roe": 6.57,
+        "roce": 7.92,
+        "de": null,
+        "div_yield": 1.57,
+        "market_cap": 61875.0
+      }
+    },
+    {
       "symbol": "TATACHEM",
       "name": "Tata Chemicals Ltd",
       "sector": "Chemicals",
@@ -13150,10 +13176,10 @@
       "name": "Vishal Mega Mart Ltd",
       "sector": "Consumer Services",
       "current_price": 85.6,
-      "week52_high": 138.0,
+      "week52_high": 137.0,
       "week52_low": 76.1,
       "pct_above_52w_low": 12.5,
-      "pct_below_52w_high": 38.0,
+      "pct_below_52w_high": 37.5,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -13273,32 +13299,6 @@
         "de": null,
         "div_yield": 0.37,
         "market_cap": 72725.0
-      }
-    },
-    {
-      "symbol": "SAIL",
-      "name": "Steel Authority of India Ltd",
-      "sector": "Metals & Mining",
-      "current_price": 150.0,
-      "week52_high": 210.0,
-      "week52_low": 133.0,
-      "pct_above_52w_low": 12.8,
-      "pct_below_52w_high": 28.6,
-      "near_52w_low": true,
-      "tags": [
-        "NEAR_52W_LOW"
-      ],
-      "is_opportunity": true,
-      "screener_url": "https://www.screener.in/company/SAIL/consolidated/",
-      "ratios": {
-        "pe": 10.3,
-        "industry_pe": null,
-        "pb": null,
-        "roe": 6.57,
-        "roce": 7.92,
-        "de": null,
-        "div_yield": 1.57,
-        "market_cap": 61875.0
       }
     },
     {
@@ -14086,10 +14086,10 @@
       "name": "SignatureGlobal India Ltd",
       "sector": "Realty",
       "current_price": 803.0,
-      "week52_high": 1140.0,
+      "week52_high": 1138.0,
       "week52_low": 695.0,
       "pct_above_52w_low": 15.5,
-      "pct_below_52w_high": 29.6,
+      "pct_below_52w_high": 29.4,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -14398,10 +14398,10 @@
       "name": "ITC Ltd",
       "sector": "Fast Moving Consumer Goods",
       "current_price": 297.0,
-      "week52_high": 405.0,
+      "week52_high": 404.0,
       "week52_low": 253.0,
       "pct_above_52w_low": 17.4,
-      "pct_below_52w_high": 26.7,
+      "pct_below_52w_high": 26.5,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -14476,10 +14476,10 @@
       "name": "Swan Corp Ltd",
       "sector": "Chemicals",
       "current_price": 261.0,
-      "week52_high": 494.0,
+      "week52_high": 479.0,
       "week52_low": 222.0,
       "pct_above_52w_low": 17.6,
-      "pct_below_52w_high": 47.2,
+      "pct_below_52w_high": 45.5,
       "near_52w_low": true,
       "tags": [
         "NEAR_52W_LOW"
@@ -15569,10 +15569,10 @@
       "name": "KFin Technologies Ltd",
       "sector": "Financial Services",
       "current_price": 974.0,
-      "week52_high": 1109.0,
+      "week52_high": 1103.0,
       "week52_low": 784.0,
       "pct_above_52w_low": 24.2,
-      "pct_below_52w_high": 12.2,
+      "pct_below_52w_high": 11.7,
       "near_52w_low": true,
       "tags": [
         "DISCOUNTED_ZONE"
@@ -15587,7 +15587,7 @@
         "roce": 29.2,
         "de": null,
         "div_yield": 1.23,
-        "market_cap": 16841.0
+        "market_cap": 16843.0
       }
     },
     {
@@ -15751,10 +15751,10 @@
       "name": "Swiggy Ltd",
       "sector": "Consumer Services",
       "current_price": 211.0,
-      "week52_high": 407.0,
+      "week52_high": 400.0,
       "week52_low": 169.0,
       "pct_above_52w_low": 24.9,
-      "pct_below_52w_high": 48.2,
+      "pct_below_52w_high": 47.2,
       "near_52w_low": true,
       "tags": [
         "DISCOUNTED_ZONE"
@@ -15933,10 +15933,10 @@
       "name": "Coromandel International Ltd",
       "sector": "Chemicals",
       "current_price": 2080.0,
-      "week52_high": 2409.0,
+      "week52_high": 2399.0,
       "week52_low": 1651.0,
       "pct_above_52w_low": 26.0,
-      "pct_below_52w_high": 13.7,
+      "pct_below_52w_high": 13.3,
       "near_52w_low": true,
       "tags": [
         "DISCOUNTED_ZONE"
@@ -16159,7 +16159,7 @@
         "roce": 7.02,
         "de": null,
         "div_yield": 1.52,
-        "market_cap": 1323741.0
+        "market_cap": 1323762.0
       }
     },
     {
@@ -16973,14 +16973,14 @@
       "is_opportunity": false,
       "screener_url": "https://www.screener.in/company/CHOLAFIN/consolidated/",
       "ratios": {
-        "pe": 24.2,
+        "pe": 24.7,
         "industry_pe": null,
         "pb": null,
         "roe": 19.4,
         "roce": 9.71,
         "de": null,
         "div_yield": 0.11,
-        "market_cap": 150362.0
+        "market_cap": 153402.0
       }
     },
     {
@@ -17112,10 +17112,10 @@
       "name": "PB Fintech Ltd",
       "sector": "Financial Services",
       "current_price": 1239.0,
-      "week52_high": 1925.0,
+      "week52_high": 1905.0,
       "week52_low": 916.0,
       "pct_above_52w_low": 35.3,
-      "pct_below_52w_high": 35.6,
+      "pct_below_52w_high": 35.0,
       "near_52w_low": false,
       "tags": [],
       "is_opportunity": false,
@@ -17300,7 +17300,7 @@
         "roce": 7.18,
         "de": null,
         "div_yield": 0.73,
-        "market_cap": 1183170.0
+        "market_cap": 1183202.0
       }
     },
     {
@@ -17570,7 +17570,7 @@
         "roce": 5.98,
         "de": null,
         "div_yield": 0.0,
-        "market_cap": 66554.0
+        "market_cap": 66553.0
       }
     },
     {
@@ -17996,10 +17996,10 @@
       "name": "Firstsource Solutions Ltd",
       "sector": "Services",
       "current_price": 295.0,
-      "week52_high": 345.0,
+      "week52_high": 344.0,
       "week52_low": 201.0,
       "pct_above_52w_low": 46.8,
-      "pct_below_52w_high": 14.5,
+      "pct_below_52w_high": 14.2,
       "near_52w_low": false,
       "tags": [],
       "is_opportunity": false,
@@ -18478,6 +18478,30 @@
       }
     },
     {
+      "symbol": "MAHABANK",
+      "name": "Bank of Maharashtra",
+      "sector": "Banking",
+      "current_price": 87.6,
+      "week52_high": 109.0,
+      "week52_low": 57.3,
+      "pct_above_52w_low": 52.9,
+      "pct_below_52w_high": 19.6,
+      "near_52w_low": false,
+      "tags": [],
+      "is_opportunity": false,
+      "screener_url": "https://www.screener.in/company/MAHABANK/consolidated/",
+      "ratios": {
+        "pe": 8.42,
+        "industry_pe": null,
+        "pb": null,
+        "roe": 22.6,
+        "roce": 6.03,
+        "de": null,
+        "div_yield": 2.51,
+        "market_cap": 67378.0
+      }
+    },
+    {
       "symbol": "KIRLOSENG",
       "name": "Kirloskar Oil Engines Ltd",
       "sector": "Capital Goods",
@@ -18523,30 +18547,6 @@
         "de": null,
         "div_yield": 0.12,
         "market_cap": 72143.0
-      }
-    },
-    {
-      "symbol": "MAHABANK",
-      "name": "Bank of Maharashtra",
-      "sector": "Banking",
-      "current_price": 87.6,
-      "week52_high": 109.0,
-      "week52_low": 56.9,
-      "pct_above_52w_low": 54.0,
-      "pct_below_52w_high": 19.6,
-      "near_52w_low": false,
-      "tags": [],
-      "is_opportunity": false,
-      "screener_url": "https://www.screener.in/company/MAHABANK/consolidated/",
-      "ratios": {
-        "pe": 8.42,
-        "industry_pe": null,
-        "pb": null,
-        "roe": 22.6,
-        "roce": 6.03,
-        "de": null,
-        "div_yield": 2.51,
-        "market_cap": 67378.0
       }
     },
     {
@@ -20525,8 +20525,8 @@
       "sector": "Chemicals",
       "current_price": 2040.0,
       "week52_high": 2112.0,
-      "week52_low": 829.0,
-      "pct_above_52w_low": 146.1,
+      "week52_low": 830.0,
+      "pct_above_52w_low": 145.8,
       "pct_below_52w_high": 3.4,
       "near_52w_low": false,
       "tags": [
